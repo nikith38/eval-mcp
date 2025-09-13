@@ -1,0 +1,6 @@
+FastMCP
+langchain_openai
+langchain_community
+mcp
+langchain_mcp_adapters.tools
+langchain_core
